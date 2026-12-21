@@ -1,4 +1,13 @@
 {
   "name": "Minha Fonte",
-  "downloads": []
+  "downloads": [
+    {
+      "title": "SuperTux",
+      "fileSize": "100 MB",
+      "uploadDate": "2026-12-21T00:00:00.000Z",
+      "uris": [
+        "https://www.mediafire.com/SEU-LINK"
+      ]
+    }
+  ]
 }
